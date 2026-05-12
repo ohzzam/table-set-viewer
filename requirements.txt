@@ -1,0 +1,6 @@
+pymysql
+psycopg2
+pandas
+openpyxl
+PyQt5
+pyodbc

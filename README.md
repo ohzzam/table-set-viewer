@@ -19,7 +19,8 @@ DB 접근 정보를 입력하면 해당 데이터베이스의 테이블 목록, 
    ```bash
    pip install -r requirements.txt
    ```
-   (Oracle: `pip install cx_Oracle`, Cubrid: `pip install CUBRID-Python` 필요)
+   (Oracle: `pip install cx_Oracle` 필요)
+   - Cubrid는 `CUBRID-Python` 또는 `pyodbc + CUBRID ODBC Driver` 중 하나로 연결할 수 있습니다.
 3. 실행:
    ```bash
    python TABLE_SET/main.py
